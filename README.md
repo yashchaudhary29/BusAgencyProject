@@ -68,3 +68,4 @@ CREATE TABLE bookings (
     booking_id INT PRIMARY KEY AUTO_INCREMENT,
     bus_id INT
 );
+0000
